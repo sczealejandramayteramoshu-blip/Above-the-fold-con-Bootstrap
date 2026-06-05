@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YUKI</title>
+
+    <link rel="stylesheet" href="./css/bootstrap.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Luckiest+Guy&display=swap" rel="stylesheet">
+
+    <style>
+
+        *{
+            margin:0;
+            padding:0;
+            box-sizing:border-box;
+            text-align:center;
+        }
+
+        body{
+            font-family:'Luckiest Guy', cursive;
+        }
+
+        header{
+            background:black;
+            color:white;
+            padding:20px;
+        }
+
+        .menu{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    list-style:none;
+    margin:0;
+    padding:0;
+    gap:10px;
+}
+.menu li{
+    margin-left:8px;
+    white-space:nowrap;
+}
+
+        a{
+            text-decoration:none;
+            color:white;
+        }
+
+        .contenido{
+            background:black;
+            color:white;
+            padding:40px 20px;
+        }
+
+        h1{
+            letter-spacing:2px;
+        }
+
+        .rojo{
+            color:red;
+        }
+
+        img{
+            max-width:100%;
+            height:auto;
+        }
+
+        button{
+    background:red;
+    color:white;
+    border:none;
+    padding:6px 10px;
+    border-radius:5px;
+    font-weight:bold;
+    letter-spacing:1px;
+    font-size:12px;
+    white-space:nowrap;
+}
+        .servicio{
+            background:white;
+            color:black;
+            padding:50px 20px;
+        }
+
+        .row-servicios .col-lg-3{
+            padding-top:50px;
+            padding-bottom:50px;
+        }
+
+        .comillas{
+            color:red;
+            font-size:35px;
+            margin-bottom:10px;
+        }
+
+        .testimonios h6{
+            color:#c0c0c0;
+            margin-top:15px;
+            font-size:14px;
+        }
+
+        .sobre-mi{
+            padding:50px 20px;
+        }
+
+        .sobre-mi p{
+            max-width:900px;
+            margin:auto;
+            line-height:1.8;
+            font-size:18px;
+        }
+
+        footer{
+            background:black;
+            color:white;
+        }
+
+        .menu{
+    display:flex;
+    justify-content:flex-end;
+    align-items:center;
+    list-style:none;
+    flex-wrap:nowrap;
+}
+
+.menu li{
+    margin-left:10px;
+}
+.row{
+    margin-left:0;
+    margin-right:0;
+}
+.calavera{
+    width:200px;
+    height:auto;
+    border-radius:20px;
+}
+.calavera{
+    display:block;
+    margin:40px auto;
+}
+    </style>
+
+</head>
+<body>
+
+<div class="container-fluid p-0">
+
+    <header>
+
+    <div class="row">
+
+        <div class="col-lg-2">
+            <h2>YUKI</h2>
+        </div>
+
+        <nav class="col-lg-10">
+
+            <ul class="menu">
+    <li><a href="#">Inicio</a></li>
+    <li><a href="#">Servicios</a></li>
+    <li><a href="#">Portafolio</a></li>
+    <li><button>CONTACTO</button></li>
+</ul>
+
+        </nav>
+
+    </div>
+
+</header>
+
+    <main>
+
+        <div class="row contenido">
+
+            <div class="col-sm-12 col-lg-4">
+
+                <h1>CREATIVIDAD</h1>
+                <h1>SIN <span class="rojo">LÍMITES</span></h1>
+
+                <h6>No diseño bonito, diseño con actitud</h6>
+
+                <button>CONTACTAME</button>
+
+            </div>
+
+            <div class="col-sm-12 col-lg-4">
+
+                <img src="asset/ale-foto.png" alt="Calavera" class="calavera">
+
+            </div>
+
+            <div class="col-sm-12 col-lg-4">
+
+                <h1>DISEÑOS QUE</h1>
+                <h1><span class="rojo">HABLAN</span></h1>
+                <h1>POR TU MARCA</h1>
+
+            </div>
+
+        </div>
+
+    </main>
+
+    <div class="row row-servicios">
+
+        <div class="col-sm-12 col-md-6 col-lg-3 servicio">
+            <h5>SERVICIO</h5>
+            <h2>LO QUE HAGO</h2>
+        </div>
+
+        <div class="col-sm-12 col-md-6 col-lg-3">
+            <h1>3D</h1>
+        </div>
+
+        <div class="col-sm-12 col-md-6 col-lg-3">
+            <h1>EDITORIAL</h1>
+        </div>
+
+        <div class="col-sm-12 col-md-6 col-lg-3">
+            <h1>FOTOGRAFÍA</h1>
+        </div>
+
+    </div>
+
+    <div class="row contenido">
+
+        <div class="col-sm-12 col-md-6 col-lg-3">
+            <h5>TESTIMONIOS</h5>
+            <h2>LO QUE DICEN</h2>
+        </div>
+
+        <div class="col-sm-12 col-md-6 col-lg-3">
+            <p class="comillas">❝</p>
+            <p>Me gustó mucho su forma de trabajo. Entendió perfectamente lo que quería transmitir.</p>
+            <h6>- Brand Street</h6>
+        </div>
+
+        <div class="col-sm-12 col-md-6 col-lg-3">
+            <p class="comillas">❝</p>
+            <p>Excelente trabajo visual. Cada detalle transmite personalidad y profesionalismo.</p>
+            <h6>- Urban Clothing</h6>
+        </div>
+
+        <div class="col-sm-12 col-md-6 col-lg-3">
+            <p class="comillas">❝</p>
+            <p>Logró crear una identidad visual moderna y auténtica para nuestra marca.</p>
+            <h6>- Style Zone</h6>
+        </div>
+
+    </div>
+
+    <div class="row sobre-mi">
+
+        <div class="col-sm-12 col-lg-3">
+            <h1>SOBRE MÍ</h1>
+        </div>
+
+        <div class="col-sm-12 col-lg-9">
+            <p>
+                Yuki es una marca personal enfocada en el diseño gráfico, la fotografía y la creatividad visual urbana.
+                Cada proyecto busca transmitir personalidad, actitud y una identidad auténtica para cada marca.
+            </p>
+        </div>
+
+    </div>
+
+    <footer>
+
+        <div class="row contenido">
+
+
+    <div class="col-6 col-lg-3">
+        <h3>Navegación</h3>
+        <p>Inicio</p>
+        <p>Sobre mí</p>
+        <p>Servicios</p>
+    </div>
+
+    <div class="col-6 col-lg-3">
+        <h3>Sígueme</h3>
+        <p>Instagram</p>
+        <p>Facebook</p>
+        <p>Behance</p>
+    </div>
+    <div class="col-6 col-lg-3">
+        <h3>Contacto</h3>
+        <p>alejandraramoshrz@gmail.com</p>
+        <button>ESCRÍBEME</button>
+    </div>
+
+    <div class="col-6 col-lg-3">
+        <h3>YUKI</h3>
+        <p>Diseño con actitud</p>
+    </div>
+
+</div>
+
+    </footer>
+
+</div>
+
+<script src="js/bootstrap.bundle.js"></script>
+
+</body>
+</html>
